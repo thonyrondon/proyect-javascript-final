@@ -1,0 +1,62 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.dark {
+  background-color: black;
+}
+
+.presentacion::before {
+  content: ""; /* Crea un pseudo-elemento vacío */
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url(./img/goat.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: top;
+  background-attachment: fixed;
+  opacity: 0.5; /* Aplica opacidad solo a la imagen */
+  z-index: -1; /* Asegura que quede detrás del contenido */
+}
+
+.presentacion h1 div li {
+  margin: 100px 50px 50px 50px;
+  font-size: 40px;
+  position: relative; /* Mantiene el texto encima de la capa opaca */
+  color: black; /* Asegura que el texto no esté opaco */
+  padding: 20px;
+}
+
+.jugadores {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.pintar {
+  border: solid 2px black;
+  height: 150px;
+  width: 200px;
+}
+
+.info-jugador {
+  margin: 20px;
+  padding: 15px;
+  background-color: #f9f9f9;
+  border-left: 4px solid #007bff;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.lista {
+  margin-top: 20px;
+  margin-left: 20px;
+  padding: 10px;
+  border-bottom: 2px solid #ccc;
+}

@@ -1,0 +1,84 @@
+{
+  "jugadores": [
+    {
+      "id": 1,
+      "nombre": "Lionel Messi",
+      "edad": 36,
+      "posicion": "Delantero",
+      "equipo": "Inter Miami",
+      "nacionalidad": "Argentina",
+      "goles": 820,
+      "asistencias": 350
+    },
+    {
+      "id": 2,
+      "nombre": "Cristiano Ronaldo",
+      "edad": 40,
+      "posicion": "Delantero",
+      "equipo": "Al-Nassr",
+      "nacionalidad": "Portugal",
+      "goles": 850,
+      "asistencias": 230
+    },
+    {
+      "id": 3,
+      "nombre": "Kylian Mbappe",
+      "edad": 26,
+      "posicion": "Delantero",
+      "equipo": "Real Madrid",
+      "nacionalidad": "Francia",
+      "goles": 280,
+      "asistencias": 110
+    },
+    {
+      "id": 4,
+      "nombre": "Kevin De Bruyne",
+      "edad": 34,
+      "posicion": "Centrocampista",
+      "equipo": "Napoli",
+      "nacionalidad": "Bélgica",
+      "goles": 120,
+      "asistencias": 210
+    },
+    {
+      "id": 5,
+      "nombre": "Virgil van Dijk",
+      "edad": 33,
+      "posicion": "Defensa",
+      "equipo": "Liverpool",
+      "nacionalidad": "Países Bajos",
+      "goles": 45,
+      "asistencias": 20
+    },
+    {
+      "id": 6,
+      "nombre": "Erling Haaland",
+      "edad": 24,
+      "posicion": "Delantero",
+      "equipo": "Manchester City",
+      "nacionalidad": "Noruega",
+      "goles": 170,
+      "asistencias": 50
+    },
+    {
+      "id": 7,
+      "nombre": "Luka Modric",
+      "edad": 39,
+      "posicion": "Centrocampista",
+      "equipo": "AC Milan",
+      "nacionalidad": "Croacia",
+      "goles": 95,
+      "asistencias": 180
+    },
+    {
+      "id": 8,
+      "nombre": "Pedri",
+      "edad": 22,
+      "posicion": "Centrocampista",
+      "equipo": "Barcelona",
+      "nacionalidad": "España",
+      "goles": 30,
+      "asistencias": 40
+    }
+  ]
+}
